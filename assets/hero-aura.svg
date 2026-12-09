@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Thangellapally Jaswanthsai — cybersecurity, CLI tooling and macOS automation</title>
+  <desc id="heroDesc">Cyber terminal profile banner with a neon green and cyan HUD, an operator identity block and a live system status panel for brewcli, cybercli and omnicli.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#15141B"/>
+      <stop offset="0.5" stop-color="#171620"/>
+      <stop offset="1" stop-color="#1A1922"/>
+    </linearGradient>
+    <linearGradient id="name" x1="64" y1="110" x2="620" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F0FF"/>
+      <stop offset="0.42" stop-color="#A277FF"/>
+      <stop offset="1" stop-color="#82AAFF"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0" y1="64" x2="0" y2="336" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A277FF" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#82AAFF" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#A277FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0" cy="0" r="1" gradientTransform="translate(1000 120) rotate(90) scale(260 470)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A277FF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#A277FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura2" cx="0" cy="0" r="1" gradientTransform="translate(220 390) rotate(-90) scale(220 420)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#82AAFF" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#82AAFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#262334" stroke-opacity="0.55"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" fill-opacity="0.2"/>
+    </pattern>
+    <filter id="blur8" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="blur2" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="400" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="400" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="400" rx="18" fill="url(#aura)"/>
+  <rect width="1200" height="400" rx="18" fill="url(#aura2)"/>
+  <rect width="1200" height="400" rx="18" fill="url(#scan)"/>
+  <rect x="0.5" y="0.5" width="1199" height="399" rx="17.5" stroke="#2D2B3A"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#A277FF" opacity="0.07" font-size="8">
+    <text x="656" y="92">01001</text>
+    <text x="656" y="112">0xA7</text>
+    <text x="656" y="132">TLS</text>
+    <text x="656" y="152">SSH</text>
+    <text x="656" y="172">0x7F</text>
+    <text x="656" y="192">AUTH</text>
+    <text x="656" y="212">10110</text>
+    <text x="656" y="232">0xDE</text>
+    <text x="656" y="252">root</text>
+    <text x="656" y="272">0xBE</text>
+    <text x="656" y="292">01010</text>
+    <text x="656" y="312">sudo</text>
+    <text x="1148" y="82">0x7F</text>
+    <text x="1148" y="102">TLS</text>
+    <text x="1148" y="122">SSH</text>
+    <text x="1148" y="142">AUTH</text>
+    <text x="1148" y="162">0xA9</text>
+    <text x="1148" y="182">0101</text>
+    <text x="1148" y="202">0xDE</text>
+    <text x="1148" y="222">root</text>
+    <text x="1148" y="242">0xBE</text>
+    <text x="1148" y="262">TLS</text>
+    <text x="1148" y="282">AUTH</text>
+    <text x="1148" y="302">0x01</text>
+    <text x="1148" y="322">SSH</text>
+    <text x="1148" y="342">0x7F</text>
+  </g>
+
+  <circle cx="28" cy="26" r="5" fill="#FF676D"/>
+  <circle cx="44" cy="26" r="5" fill="#FFCA85"/>
+  <circle cx="60" cy="26" r="5" fill="#A277FF"/>
+  <text x="80" y="30" fill="#8B879B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">root@js24-cysec-dev: ~/profile</text>
+  <text x="1136" y="30" text-anchor="end" fill="#82AAFF" fill-opacity="0.75" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2">SECURE SHELL // TLS 1.3</text>
+  <line x1="20" y1="44" x2="1180" y2="44" stroke="#2D2B3A"/>
+
+  <rect x="40" y="64" width="2" height="272" rx="1" fill="url(#rail)" opacity="0.7"/>
+  <text x="64" y="88" fill="#6E5C9E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2">❯ whoami</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="700" font-size="38" letter-spacing="1.6">
+    <text x="64" y="144" fill="#A277FF" fill-opacity="0.32" filter="url(#blur8)">THANGELLAPALLY</text>
+    <text x="64" y="188" fill="#A277FF" fill-opacity="0.32" filter="url(#blur8)">JASWANTHSAI</text>
+    <text x="66" y="146" fill="#82AAFF" fill-opacity="0.16">THANGELLAPALLY</text>
+    <text x="66" y="190" fill="#82AAFF" fill-opacity="0.16">JASWANTHSAI</text>
+    <text x="64" y="144" fill="url(#name)">THANGELLAPALLY</text>
+    <text x="64" y="188" fill="url(#name)">JASWANTHSAI</text>
+  </g>
+
+  <text x="64" y="216" fill="#A9A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">cybersecurity · cli tooling · macos automation</text>
+
+  <text x="64" y="252" fill="#A277FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">❯</text>
+  <text x="86" y="252" fill="#EDECEE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">building fast, local-first tools for the terminal.</text>
+  <rect x="504" y="239" width="8" height="15" rx="1" fill="#A277FF">
+    <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+  </rect>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" text-anchor="middle">
+    <rect x="64" y="280" width="58" height="24" rx="12" fill="#1C1B22" stroke="#3A3352"/>
+    <text x="93" y="296" fill="#C9B8FF">macOS</text>
+    <rect x="130" y="280" width="82" height="24" rx="12" fill="#1C1B22" stroke="#3A3352"/>
+    <text x="171" y="296" fill="#C9B8FF">Homebrew</text>
+    <rect x="220" y="280" width="46" height="24" rx="12" fill="#1C1B22" stroke="#3A3352"/>
+    <text x="243" y="296" fill="#C9B8FF">fzf</text>
+    <rect x="274" y="280" width="64" height="24" rx="12" fill="#1C1B22" stroke="#3A3352"/>
+    <text x="306" y="296" fill="#C9B8FF">Python</text>
+    <rect x="346" y="280" width="62" height="24" rx="12" fill="#1C1B22" stroke="#3A3352"/>
+    <text x="377" y="296" fill="#C9B8FF">Kotlin</text>
+    <rect x="416" y="280" width="40" height="24" rx="12" fill="#1C1B22" stroke="#3A3352"/>
+    <text x="436" y="296" fill="#C9B8FF">Go</text>
+  </g>
+
+  <text x="64" y="334" fill="#FFCA85" fill-opacity="0.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5">[ ! ] AUTHORIZED USE ONLY</text>
+
+  <rect x="740" y="64" width="396" height="288" rx="12" fill="#1C1B22" stroke="#2D2B3A"/>
+  <g stroke="#A277FF" stroke-opacity="0.4">
+    <path d="M752 76H764M752 76V88"/>
+    <path d="M1124 76H1112M1124 76V88"/>
+    <path d="M752 340H764M752 340V328"/>
+    <path d="M1124 340H1112M1124 340V328"/>
+  </g>
+  <text x="764" y="90" fill="#EDECEE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2">SYSTEM STATUS</text>
+  <text x="1120" y="90" text-anchor="end" fill="#A277FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1">● ONLINE</text>
+  <line x1="764" y1="102" x2="1112" y2="102" stroke="#2D2B3A"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <circle cx="770" cy="124" r="3" fill="#A277FF"/>
+    <text x="784" y="128" fill="#D8CCFF" font-size="11.5">brewcli</text>
+    <text x="880" y="128" fill="#A277FF" font-size="10.5">[ OK ]</text>
+    <text x="930" y="128" fill="#8B879B" font-size="10">85 packages · up to date</text>
+
+    <circle cx="770" cy="156" r="3" fill="#A277FF"/>
+    <text x="784" y="160" fill="#D8CCFF" font-size="11.5">cybercli</text>
+    <text x="880" y="160" fill="#A277FF" font-size="10.5">[ OK ]</text>
+    <text x="930" y="160" fill="#8B879B" font-size="10">109 tools · 13 bundles</text>
+
+    <circle cx="770" cy="188" r="3" fill="#A277FF"/>
+    <text x="784" y="192" fill="#D8CCFF" font-size="11.5">omnicli</text>
+    <text x="880" y="192" fill="#A277FF" font-size="10.5">[ OK ]</text>
+    <text x="930" y="192" fill="#8B879B" font-size="10">534 tools · 3 platforms</text>
+
+    <circle cx="770" cy="220" r="3" fill="#A277FF"/>
+    <text x="784" y="224" fill="#D8CCFF" font-size="11.5">github</text>
+    <text x="880" y="224" fill="#A277FF" font-size="10.5">[ OK ]</text>
+    <text x="930" y="224" fill="#8B879B" font-size="10">profile · README deployed</text>
+  </g>
+
+  <line x1="764" y1="242" x2="1112" y2="242" stroke="#2D2B3A"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="764" y="262" fill="#5C5470" font-size="9" letter-spacing="1.5">NODE</text>
+    <text x="764" y="278" fill="#A9A3B8" font-size="10.5">macos arm64</text>
+    <text x="930" y="262" fill="#5C5470" font-size="9" letter-spacing="1.5">SHELL</text>
+    <text x="930" y="278" fill="#A9A3B8" font-size="10.5">zsh 5.9</text>
+    <text x="764" y="302" fill="#5C5470" font-size="9" letter-spacing="1.5">CLEARANCE</text>
+    <text x="764" y="318" fill="#A277FF" font-size="10.5">OPERATOR</text>
+    <text x="930" y="302" fill="#5C5470" font-size="9" letter-spacing="1.5">SESSION</text>
+    <text x="930" y="318" fill="#A9A3B8" font-size="10.5">0x24</text>
+  </g>
+
+  <text x="764" y="340" fill="#A277FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">❯</text>
+  <rect x="782" y="331" width="6" height="10" rx="1" fill="#A277FF">
+    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+  <text x="796" y="340" fill="#5C5470" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">awaiting input...</text>
+
+  <line x1="64" y1="356" x2="1136" y2="356" stroke="#2D2B3A"/>
+  <text x="64" y="374" fill="#5C5470" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.5">// profile.node</text>
+  <text x="1032" y="374" text-anchor="end" fill="#5C5470" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.5">SIGNAL</text>
+  <g fill="#A277FF" opacity="0.7">
+    <rect x="1044" y="368" width="6" height="6" rx="1"/>
+    <rect x="1053" y="368" width="6" height="6" rx="1"/>
+    <rect x="1062" y="368" width="6" height="6" rx="1"/>
+    <rect x="1071" y="368" width="6" height="6" rx="1"/>
+    <rect x="1080" y="368" width="6" height="6" rx="1"/>
+  </g>
+  <text x="1136" y="374" text-anchor="end" fill="#5C5470" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.5">100%</text>
+</svg>
