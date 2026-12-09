@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/hero-cyber.svg" alt="Thangellapally Jaswanthsai — cybersecurity, CLI tooling and macOS automation" width="100%" />
+  <img src="./assets/hero-aura.svg" alt="Thangellapally Jaswanthsai — Aura terminal profile for cybersecurity, CLI tooling and macOS automation" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=js24-cysec-dev&amp;style=for-the-badge&amp;color=00FF9C&amp;labelColor=050A08&amp;label=PROFILE+VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-00E5FF?style=for-the-badge&amp;labelColor=050A08" alt="Focus: cybersecurity" />
-  <img src="https://img.shields.io/badge/BUILDING-BREWCLI%20%2B%20CYBERCLI%20%2B%20OMNICLI-00FF9C?style=for-the-badge&amp;labelColor=050A08" alt="Building brewcli, cybercli and omnicli" />
+  <img src="https://komarev.com/ghpvc/?username=js24-cysec-dev&amp;style=for-the-badge&amp;color=A277FF&amp;labelColor=15141B&amp;label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-61FFCA?style=for-the-badge&amp;labelColor=15141B" alt="Focus: cybersecurity" />
+  <img src="https://img.shields.io/badge/BUILDING-BREWCLI%20%2B%20CYBERCLI%20%2B%20OMNICLI-A277FF?style=for-the-badge&amp;labelColor=15141B" alt="Building brewcli, cybercli and omnicli" />
 </p>
 
 ## `❯ 01` WHOAMI
@@ -14,6 +14,7 @@
 operator    Thangellapally Jaswanthsai
 focus       cybersecurity · cli tooling · macos automation
 status      building brewcli · cybercli · omnicli
+palette     aura · #A277FF · #61FFCA · #82AAFF
 ```
 
 I build fast, quiet tools for the terminal: sharp CLIs, focused fzf workflows,
@@ -29,7 +30,7 @@ predictable behaviour, and documentation that respects the reader's time.
 ```
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider-aura.svg" width="100%" alt="" />
 </p>
 
 ## `❯ 02` WORKSPACE
@@ -46,7 +47,7 @@ predictable behaviour, and documentation that respects the reader's time.
 `[ PUBLIC ]` **[Kali-Linux](https://github.com/js24-cysec-dev/Kali-Linux)** field notes · **[neetcode-submissions](https://github.com/js24-cysec-dev/neetcode-submissions)** auto-synced solutions · **[Leetcode_Hub](https://github.com/js24-cysec-dev/Leetcode_Hub)** Java practice.
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider-aura.svg" width="100%" alt="" />
 </p>
 
 ## `❯ 03` PRINCIPLES
@@ -59,37 +60,53 @@ predictable behaviour, and documentation that respects the reader's time.
 ```
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider-aura.svg" width="100%" alt="" />
 </p>
 
 ## `❯ 04` TOOLCHAIN
 
 <p align="center">
-  <img src="./assets/toolchain.svg" alt="Toolchain: Python, Shell, Kotlin, Java and Go on macOS, Linux and Android" width="100%" />
+  <img src="./assets/toolchain-aura.svg" alt="Toolchain: Python, Shell, Kotlin, Java and Go on macOS, Linux and Android" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider-aura.svg" width="100%" alt="" />
 </p>
 
 ## `❯ 05` TELEMETRY
 
 <p align="center">
-  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=js24-cysec-dev&amp;theme=gotham" alt="GitHub stats: commits, stars, pull requests and issues" />
-  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=js24-cysec-dev&amp;theme=gotham" alt="Top languages by commit" />
+  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=js24-cysec-dev&amp;theme=aura&amp;animation=stagger" alt="GitHub stats: stars, commits, pull requests, issues and repositories contributed to" />
+  <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=js24-cysec-dev&amp;theme=aura&amp;utcOffset=5.5&amp;animation=draw" alt="Commits by hour in IST" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=js24-cysec-dev&amp;hide_border=true&amp;background=0A0F0D&amp;ring=00FF9C&amp;fire=00E5FF&amp;currStreakLabel=00FF9C&amp;sideLabels=8B9E93&amp;dates=5C6F64&amp;sideNums=00FF9C&amp;currStreakNum=00E5FF&amp;disable_animations=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=js24-cysec-dev&amp;theme=aura&amp;hide_border=true&amp;disable_animations=true" alt="GitHub contribution streak" />
 </p>
 
-<p align="center"><sub><code>// public telemetry · generated on load</code></sub></p>
+<p align="center"><sub><code>// aura theme · stats + productive time · IST (UTC +5:30)</code></sub></p>
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider-aura.svg" width="100%" alt="" />
 </p>
 
-## `❯ 06` CONTACT
+## `❯ 06` CONTRIBUTION MATRIX
+
+<p align="center">
+  <img src="./assets/contributions-aura.svg" width="100%" alt="Aura contribution matrix for the last 26 weeks, with total, active-day and peak-day readouts" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/js24-cysec-dev/js24-cysec-dev/output/aura-snake.gif" width="100%" alt="Aura contribution snake animation" />
+</p>
+
+<p align="center"><sub><code>// matrix + snake rendered daily by GitHub Actions · custom SVG · aura palette</code></sub></p>
+
+<p align="center">
+  <img src="./assets/divider-aura.svg" width="100%" alt="" />
+</p>
+
+## `❯ 07` CONTACT
 
 ```console
 $ contact --collaboration
@@ -104,5 +121,5 @@ the relevant repository.
 ---
 
 <p align="center">
-  <code>❯ build fast · document clearly · test responsibly</code>
+  <code>❯ fast feedback · clear blast radius · docs as product</code>
 </p>
